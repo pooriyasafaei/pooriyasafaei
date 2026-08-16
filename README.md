@@ -55,9 +55,20 @@ I am an M.Sc. student in Computer Science at <a href="https://en.sharif.edu/">Sh
 
 <a href="https://github.com/pooriyasafaei/academic-projects"><img src="https://img.shields.io/badge/Explore%20the%20full%20portfolio-30%2B%20implementations-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Explore the academic-projects repository"></a>
 
-## 📊 Contributions
+## 📊 GitHub Statistics
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=pooriyasafaei&theme=transparent&hide_border=true)](https://git.io/streak-stats)
+<p align="left">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=pooriyasafaei&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=github_dark&hide_title=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=pooriyasafaei&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=default&hide_title=true" />
+  <img height="150" alt="GitHub statistics for pooriyasafaei" src="https://github-readme-stats.vercel.app/api?username=pooriyasafaei&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&hide_title=true" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pooriyasafaei&layout=compact&hide_border=true&langs_count=8&theme=github_dark&exclude_repo=stdlib,numbro,apollo-universal-starter-kit,RestaurantManager,Flight-Service-Backend,Backend-Resarch-gRPC,NetworkTA,DataCoLab-Assessment,claude-code" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pooriyasafaei&layout=compact&hide_border=true&langs_count=8&theme=default&exclude_repo=stdlib,numbro,apollo-universal-starter-kit,RestaurantManager,Flight-Service-Backend,Backend-Resarch-gRPC,NetworkTA,DataCoLab-Assessment,claude-code" />
+  <img height="150" alt="Most used languages across research repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pooriyasafaei&layout=compact&hide_border=true&langs_count=8&exclude_repo=stdlib,numbro,apollo-universal-starter-kit,RestaurantManager,Flight-Service-Backend,Backend-Resarch-gRPC,NetworkTA,DataCoLab-Assessment,claude-code" />
+</picture>
+</p>
 
 ## 💻 Experiences
 
@@ -71,10 +82,3 @@ I am an M.Sc. student in Computer Science at <a href="https://en.sharif.edu/">Sh
 I am currently applying for <b>Ph.D. positions</b> in trustworthy AI, interpretability, and reasoning for the Fall 2027 intake, and I am glad to discuss collaborations or research questions by email.
 </p>
 
-![](https://komarev.com/ghpvc/?username=pooriyasafaei&style=flat-square&color=blue)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pooriyasafaei/pooriyasafaei/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pooriyasafaei/pooriyasafaei/output/github-snake.svg" />
-  <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/pooriyasafaei/pooriyasafaei/output/github-snake.svg" />
-</picture>
