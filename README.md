@@ -28,17 +28,7 @@ I am an M.Sc. student in Computer Science at <a href="https://en.sharif.edu/">Sh
   </tr>
 </table>
 
-## 📄 Selected Publications
-
-- **Interpreting Black-Box Large Language Models with Sentence-Level Energy Landscapes.**  
-  Maryam Rezaee, **Pooriya Safaei**, Maryam Asgarinezhad, Fatemeh Seyyedsalehi. *Preprint*, 2026.  
-  [![arXiv](https://img.shields.io/badge/arXiv-2608.02879-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2608.02879)
-
-- **KG-FairDiff: Knowledge Graph-Guided Prompt Refinement for Demographically Fair Text-to-Image Generation.**  
-  Farbod Davoodi, Seyed Reza Tavakoli Shiyadeh, **Pooriya Safaei**, et al. *Culture × AI Workshop, ICML 2026 (Poster)*.  
-  [![arXiv](https://img.shields.io/badge/arXiv-2606.01282-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2606.01282)
-
-## 🧪 Open-Source Research Code
+## 🧪 Some Open-Source Research Code
 
 <p align="justify">
 <b><a href="https://github.com/pooriyasafaei/academic-projects">academic-projects</a></b> is my curated portfolio of <b>30+ M.Sc.-level machine learning implementations</b> from Sharif University of Technology. Where the research question is about <i>how a mechanism works</i>, I write the mechanism from the mathematics up rather than importing it — masked convolutions, normalizing-flow coupling layers, Langevin samplers and contrastive divergence, DDPM noise schedules, group-relative policy optimization, Transformer attention blocks, and backpropagation implemented without autograd.
