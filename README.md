@@ -55,21 +55,6 @@ I am an M.Sc. student in Computer Science at <a href="https://en.sharif.edu/">Sh
 
 <a href="https://github.com/pooriyasafaei/academic-projects"><img src="https://img.shields.io/badge/Explore%20the%20full%20portfolio-30%2B%20implementations-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Explore the academic-projects repository"></a>
 
-## 📊 GitHub Statistics
-
-<p align="left">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=pooriyasafaei&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=github_dark&hide_title=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=pooriyasafaei&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=default&hide_title=true" />
-  <img height="150" alt="GitHub statistics for pooriyasafaei" src="https://github-readme-stats.vercel.app/api?username=pooriyasafaei&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&hide_title=true" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pooriyasafaei&layout=compact&hide_border=true&langs_count=8&theme=github_dark&exclude_repo=stdlib,numbro,apollo-universal-starter-kit,RestaurantManager,Flight-Service-Backend,Backend-Resarch-gRPC,NetworkTA,DataCoLab-Assessment,claude-code" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=pooriyasafaei&layout=compact&hide_border=true&langs_count=8&theme=default&exclude_repo=stdlib,numbro,apollo-universal-starter-kit,RestaurantManager,Flight-Service-Backend,Backend-Resarch-gRPC,NetworkTA,DataCoLab-Assessment,claude-code" />
-  <img height="150" alt="Most used languages across research repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pooriyasafaei&layout=compact&hide_border=true&langs_count=8&exclude_repo=stdlib,numbro,apollo-universal-starter-kit,RestaurantManager,Flight-Service-Backend,Backend-Resarch-gRPC,NetworkTA,DataCoLab-Assessment,claude-code" />
-</picture>
-</p>
-
 ## 💻 Experiences
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white) ![TensorRT-LLM](https://img.shields.io/badge/TensorRT--LLM-76B900.svg?style=for-the-badge&logo=nvidia&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
