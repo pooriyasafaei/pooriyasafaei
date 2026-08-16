@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" width="300" height="210" role="img" aria-label="Energy Landscapes">
+  <rect width="300" height="210" rx="16" fill="#7F1D1D"/>
+  <rect x="6" y="6" width="288" height="198" rx="12" fill="none" stroke="#FCA5A5" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- energy surface -->
+  <path d="M34 118 C 62 44, 96 132, 124 96 S 178 34, 206 104 S 246 138, 268 82"
+        fill="none" stroke="#FCA5A5" stroke-width="4" stroke-linecap="round"/>
+  <path d="M34 118 C 62 44, 96 132, 124 96 S 178 34, 206 104 S 246 138, 268 82 L268 148 L34 148 Z"
+        fill="#FCA5A5" fill-opacity="0.13"/>
+
+  <!-- sample descending into a basin -->
+  <circle cx="124" cy="96" r="9" fill="#FEE2E2"/>
+  <g stroke="#FDE68A" stroke-width="2.6" stroke-linecap="round" opacity="0.9">
+    <path d="M124 62 V78"/>
+    <path d="M112 70 L120 80"/>
+    <path d="M136 70 L128 80"/>
+  </g>
+
+  <!-- sentence-level ticks -->
+  <g fill="#FCA5A5" opacity="0.75">
+    <rect x="34" y="156" width="46" height="6" rx="3"/>
+    <rect x="88" y="156" width="70" height="6" rx="3" fill="#FEE2E2"/>
+    <rect x="166" y="156" width="34" height="6" rx="3"/>
+    <rect x="208" y="156" width="60" height="6" rx="3"/>
+  </g>
+
+  <text x="150" y="186" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Energy Landscapes</text>
+  <text x="150" y="200" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#FCA5A5">black-box attribution · arXiv 2608.02879</text>
+</svg>

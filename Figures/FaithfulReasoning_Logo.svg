@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" width="300" height="210" role="img" aria-label="Faithful Reasoning">
+  <rect width="300" height="210" rx="16" fill="#312E81"/>
+  <rect x="6" y="6" width="288" height="198" rx="12" fill="none" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- reasoning chain: three steps -->
+  <g fill="none" stroke="#C7D2FE" stroke-width="3.5" stroke-linecap="round">
+    <path d="M60 78 H104"/>
+    <path d="M136 78 H180"/>
+  </g>
+  <circle cx="46" cy="78" r="14" fill="#6366F1"/>
+  <circle cx="120" cy="78" r="14" fill="#6366F1"/>
+  <circle cx="194" cy="78" r="14" fill="#6366F1"/>
+
+  <!-- causal arrow down to the answer -->
+  <path d="M194 96 V116" stroke="#C7D2FE" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M188 110 L194 118 L200 110" fill="none" stroke="#C7D2FE" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="170" y="120" width="48" height="26" rx="7" fill="#A5B4FC"/>
+
+  <!-- the severed link: does the trace really cause it? -->
+  <g stroke="#F472B6" stroke-width="3.5" stroke-linecap="round">
+    <path d="M46 96 V112"/>
+    <path d="M46 124 V140"/>
+  </g>
+  <circle cx="46" cy="118" r="3.2" fill="#F472B6"/>
+
+  <text x="150" y="176" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">Faithful Reasoning</text>
+  <text x="150" y="194" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#C7D2FE">M.Sc. thesis · causal evaluation</text>
+</svg>
